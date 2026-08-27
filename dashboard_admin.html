@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Administrador</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Dashboard Administrador</h1>
+
+<nav>
+
+<button onclick="mostrar('usuarios')">Usuarios</button>
+<button onclick="mostrar('productos')">Productos</button>
+<button onclick="mostrar('ventas')">Ventas</button>
+<button onclick="logout()" class="btn-logout">
+Cerrar Sesión
+</button>
+</nav>
+
+<div id="usuarios" class="caja">
+
+<h2>CRUD Usuarios</h2>
+
+<button>Crear</button>
+<button>Editar</button>
+<button>Eliminar</button>
+<button>Listar</button>
+
+</div>
+
+<div id="productos" class="caja oculto">
+
+<h2>CRUD Productos</h2>
+
+<button>Crear</button>
+<button>Editar</button>
+<button>Eliminar</button>
+<button>Listar</button>
+
+
+</div>
+
+<div id="ventas" class="caja oculto">
+
+<h2>CRUD Ventas</h2>
+
+<button>Crear</button>
+<button>Editar</button>
+<button>Eliminar</button>
+<button>Listar</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
